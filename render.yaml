@@ -2,17 +2,12 @@ services:
   - type: web
     name: esg-intelligence-platform
     runtime: docker
-    plan: starter
-    numInstances: 1
+    plan: free
     healthCheckPath: /api/health
-    disk:
-      name: esg-platform-data
-      mountPath: /data
-      sizeGB: 10
     envVars:
+      - key: ESG_DATA_DIR
+        value: /tmp
+      - key: ESG_DB_PATH
+        value: /tmp/esg.db
       - key: ANTHROPIC_API_KEY
         sync: false
-      - key: ESG_DATA_DIR
-        value: /data
-      - key: ESG_DB_PATH
-        value: /data/esg.db
