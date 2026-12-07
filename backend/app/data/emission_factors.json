@@ -1,0 +1,82 @@
+[
+ {
+  "ef_id": "EF_DIESEL",
+  "name": "Diesel (stationary and mobile combustion)",
+  "value": 2.68,
+  "unit": "kgCO2e/L",
+  "version": "2023.1",
+  "source": "GHG Protocol / DEFRA-style fuel factor (approximate)",
+  "url": "https://ghgprotocol.org/calculation-tools-and-guidance",
+  "notes": "Verify against the latest published factor before regulatory use."
+ },
+ {
+  "ef_id": "EF_PETROL",
+  "name": "Petrol (gasoline)",
+  "value": 2.31,
+  "unit": "kgCO2e/L",
+  "version": "2023.1",
+  "source": "GHG Protocol / DEFRA-style fuel factor (approximate)",
+  "url": "https://ghgprotocol.org/calculation-tools-and-guidance",
+  "notes": "Verify before regulatory use."
+ },
+ {
+  "ef_id": "EF_NATGAS",
+  "name": "Natural gas",
+  "value": 2.02,
+  "unit": "kgCO2e/m3",
+  "version": "2023.1",
+  "source": "GHG Protocol / DEFRA-style fuel factor (approximate)",
+  "url": "https://ghgprotocol.org/calculation-tools-and-guidance",
+  "notes": "Verify before regulatory use."
+ },
+ {
+  "ef_id": "EF_COAL",
+  "name": "Coal (industrial)",
+  "value": 2400.0,
+  "unit": "kgCO2e/t",
+  "version": "2023.1",
+  "source": "IPCC 2006 Guidelines default (approximate)",
+  "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/",
+  "notes": "Verify before regulatory use."
+ },
+ {
+  "ef_id": "EF_GRID_IN",
+  "name": "India grid average electricity (location-based)",
+  "value": 0.716,
+  "unit": "kgCO2e/kWh",
+  "version": "CEA-default-1",
+  "source": "CEA CO2 Baseline Database for the Indian Power Sector (default; update to latest version)",
+  "url": "https://cea.nic.in/cdm-co2-baseline-database/",
+  "notes": "Placeholder default. Add a newer version via the Emission Factors API for your reporting year."
+ },
+ {
+  "ef_id": "EF_RESIDUAL_IN",
+    "name": "India residual mix (market-based; grid-average fallback)",
+  "value": 0.716,
+  "unit": "kgCO2e/kWh",
+  "version": "CEA-default-1",
+    "source": "Approximate default fallback to India grid-average factor when no residual mix is published",
+  "url": "https://cea.nic.in/cdm-co2-baseline-database/",
+    "notes": "This market-based calculation uses the location-based grid factor only as an explicit fallback. Replace with a supplier-specific or published residual-mix factor when available."
+ },
+ {
+  "ef_id": "EF_WASTE_LANDFILL",
+  "name": "Waste disposal (mixed, landfill average)",
+  "value": 450.0,
+  "unit": "kgCO2e/t",
+  "version": "2023.1",
+  "source": "DEFRA-style waste disposal factor (approximate)",
+  "url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting",
+  "notes": "Scope 3 category 5. Verify before regulatory use."
+ },
+ {
+  "ef_id": "EF_AIR_TRAVEL",
+  "name": "Business air travel (average passenger)",
+  "value": 0.15,
+  "unit": "kgCO2e/km",
+  "version": "2023.1",
+  "source": "DEFRA-style air travel factor (approximate)",
+  "url": "https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting",
+  "notes": "Scope 3 category 6. Verify before regulatory use."
+ }
+]

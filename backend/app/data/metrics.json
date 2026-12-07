@@ -1,0 +1,348 @@
+{
+ "electricity_consumption": {
+  "label": "Total electricity consumption",
+  "dimension": "energy",
+  "pillar": "E",
+  "description": "Total electricity consumed by the organisation in the period from grid and other sources",
+  "synonyms": [
+   "total electricity consumption",
+   "electricity consumption",
+   "electricity consumed",
+   "purchased electricity",
+   "grid electricity",
+   "power consumption",
+   "electricity purchased",
+   "electricity usage",
+   "power purchased from grid",
+   "electricity drawn from the grid",
+   "electricity from grid",
+   "grid power",
+   "power used",
+   "power consumed",
+   "grid power used"
+  ],
+  "aggregate": "sum"
+ },
+ "renewable_electricity": {
+  "label": "Renewable electricity consumed",
+  "dimension": "energy",
+  "pillar": "E",
+  "description": "Electricity from renewable sources such as solar and wind consumed in the period",
+  "synonyms": [
+   "renewable electricity",
+   "renewable energy consumption",
+   "renewable power",
+   "solar electricity",
+   "wind electricity",
+   "green power consumed",
+   "renewable energy consumed"
+  ],
+  "aggregate": "sum"
+ },
+ "diesel_consumption": {
+  "label": "Diesel consumption",
+  "dimension": "volume_liquid",
+  "pillar": "E",
+  "description": "Diesel (high speed diesel) consumed in generators, vehicles and equipment",
+  "synonyms": [
+   "diesel consumption",
+   "diesel consumed",
+   "high speed diesel",
+   "hsd consumption",
+   "diesel used",
+   "diesel usage"
+  ],
+  "aggregate": "sum"
+ },
+ "petrol_consumption": {
+  "label": "Petrol consumption",
+  "dimension": "volume_liquid",
+  "pillar": "E",
+  "description": "Petrol (gasoline) consumed by company vehicles",
+  "synonyms": [
+   "petrol consumption",
+   "petrol consumed",
+   "gasoline consumption",
+   "petrol used"
+  ],
+  "aggregate": "sum"
+ },
+ "natural_gas_consumption": {
+  "label": "Natural gas consumption",
+  "dimension": "volume_gas",
+  "pillar": "E",
+  "description": "Natural gas consumed for process heat and boilers",
+  "synonyms": [
+   "natural gas consumption",
+   "natural gas consumed",
+   "piped natural gas",
+   "png consumption",
+   "natural gas used",
+   "natural gas usage"
+  ],
+  "aggregate": "sum"
+ },
+ "coal_consumption": {
+  "label": "Coal consumption",
+  "dimension": "mass",
+  "pillar": "E",
+  "description": "Coal consumed in boilers and furnaces",
+  "synonyms": [
+   "coal consumption",
+   "coal consumed",
+   "coal used"
+  ],
+  "aggregate": "sum"
+ },
+ "water_withdrawal": {
+  "label": "Total water withdrawal",
+  "dimension": "volume_water",
+  "pillar": "E",
+  "description": "Total freshwater and other water withdrawn from all sources",
+  "synonyms": [
+   "total water withdrawal",
+   "water withdrawal",
+   "water withdrawn",
+   "freshwater withdrawal",
+   "water drawn",
+   "water consumption",
+   "water consumed",
+   "total water drawn",
+   "water usage"
+  ],
+  "aggregate": "sum"
+ },
+ "waste_generated": {
+  "label": "Total waste generated",
+  "dimension": "mass",
+  "pillar": "E",
+  "description": "Total waste generated in the period, hazardous and non-hazardous",
+  "synonyms": [
+   "total waste generated",
+   "waste generated",
+   "waste generation",
+   "waste produced",
+   "total waste produced"
+  ],
+  "aggregate": "sum"
+ },
+ "hazardous_waste": {
+  "label": "Hazardous waste generated",
+  "dimension": "mass",
+  "pillar": "E",
+  "description": "Hazardous waste generated in the period",
+  "synonyms": [
+   "hazardous waste generated",
+   "hazardous waste",
+   "hazardous waste generation",
+   "hazardous waste produced",
+   "total hazardous waste produced",
+   "total hazardous waste generated"
+  ],
+  "aggregate": "sum"
+ },
+ "nonhazardous_waste_recycled": {
+  "label": "Non-hazardous waste recycled",
+  "dimension": "mass",
+  "pillar": "E",
+  "description": "Non-hazardous waste sent for recycling or recovery; not interchangeable with hazardous waste generated",
+  "synonyms": [
+   "non-hazardous waste recycled",
+   "non hazardous waste recycled",
+   "nonhazardous waste recycled",
+   "non-hazardous waste generated",
+   "non hazardous waste generated",
+   "nonhazardous waste generated",
+   "non-hazardous waste",
+   "non hazardous waste",
+   "nonhazardous waste"
+  ],
+  "aggregate": "sum"
+ },
+ "scope1_reported": {
+  "label": "Scope 1 GHG emissions (as reported)",
+  "dimension": "emissions",
+  "pillar": "E",
+  "description": "Direct greenhouse gas emissions from owned or controlled sources as reported by the company",
+  "synonyms": [
+   "scope 1 emissions",
+   "scope 1 ghg emissions",
+   "direct ghg emissions",
+   "direct emissions",
+   "scope 1"
+  ],
+  "aggregate": "sum"
+ },
+ "scope2_reported": {
+  "label": "Scope 2 GHG emissions (as reported)",
+  "dimension": "emissions",
+  "pillar": "E",
+  "description": "Indirect greenhouse gas emissions from purchased electricity, heat or steam as reported",
+  "synonyms": [
+   "scope 2 emissions",
+   "scope 2 ghg emissions",
+   "indirect ghg emissions from purchased electricity",
+   "energy indirect emissions",
+   "scope 2"
+  ],
+  "aggregate": "sum"
+ },
+ "business_travel_air": {
+  "label": "Business air travel distance",
+  "dimension": "distance",
+  "pillar": "E",
+  "description": "Passenger distance travelled by air on business",
+  "synonyms": [
+   "business air travel",
+   "air travel distance",
+   "business travel by air",
+   "air travel"
+  ],
+  "aggregate": "sum"
+ },
+ "employees_total": {
+  "label": "Total employees",
+  "dimension": "count",
+  "pillar": "S",
+  "description": "Total number of employees (headcount) of the organisation",
+  "synonyms": [
+   "total employees",
+   "number of employees",
+   "headcount",
+   "total workforce",
+   "total number of employees",
+   "employees total",
+   "people work for the company",
+   "how many people work",
+   "people employed",
+   "staff strength"
+  ],
+  "aggregate": "last"
+ },
+ "female_employees": {
+  "label": "Female employees",
+  "dimension": "count",
+  "pillar": "S",
+  "description": "Number of female (women) employees",
+  "synonyms": [
+   "female employees",
+   "women employees",
+   "number of women employees",
+   "women in workforce",
+   "female headcount"
+  ],
+  "aggregate": "last"
+ },
+ "lost_time_injuries": {
+  "label": "Lost time injuries",
+  "dimension": "count",
+  "pillar": "S",
+  "description": "Number of lost time injuries (recordable work-related injuries causing time off)",
+  "synonyms": [
+   "lost time injuries",
+   "lost time injury cases",
+   "ltis",
+   "recordable injuries",
+   "work-related injuries"
+  ],
+  "aggregate": "sum"
+ },
+ "fatalities": {
+  "label": "Work-related fatalities",
+  "dimension": "count",
+  "pillar": "S",
+  "description": "Number of work-related fatalities among employees and workers",
+  "synonyms": [
+   "fatalities",
+   "work-related fatalities",
+   "workplace fatalities",
+   "number of fatalities"
+  ],
+  "aggregate": "sum"
+ },
+ "training_hours": {
+  "label": "Employee training hours",
+  "dimension": "hours",
+  "pillar": "S",
+  "description": "Total hours of training provided to employees",
+  "synonyms": [
+   "training hours",
+   "total training hours",
+   "hours of training",
+   "employee training hours"
+  ],
+  "aggregate": "sum"
+ },
+ "board_members_total": {
+  "label": "Total board members",
+  "dimension": "count",
+  "pillar": "G",
+  "description": "Total number of directors on the board",
+  "synonyms": [
+   "total board members",
+   "board members",
+   "number of directors",
+   "total directors",
+   "board size",
+   "directors sit on the board",
+   "how many directors",
+   "directors on the board",
+   "directors on its board"
+  ],
+  "aggregate": "last"
+ },
+ "women_on_board": {
+  "label": "Women on the board",
+  "dimension": "count",
+  "pillar": "G",
+  "description": "Number of women directors on the board",
+  "synonyms": [
+   "women directors",
+   "women on board",
+   "women on the board",
+   "female directors",
+   "number of women directors"
+  ],
+  "aggregate": "last"
+ },
+ "independent_directors": {
+  "label": "Independent directors",
+  "dimension": "count",
+  "pillar": "G",
+  "description": "Number of independent directors on the board",
+  "synonyms": [
+   "independent directors",
+   "number of independent directors"
+  ],
+  "aggregate": "last"
+ },
+ "revenue": {
+  "label": "Total revenue",
+  "dimension": "currency",
+  "pillar": "G",
+  "description": "Total revenue or turnover of the company for the period",
+  "synonyms": [
+   "total revenue",
+   "revenue",
+   "turnover",
+   "total turnover",
+   "annual revenue",
+   "net revenue"
+  ],
+  "aggregate": "sum"
+ },
+ "corruption_cases": {
+  "label": "Corruption or bribery cases",
+  "dimension": "count",
+  "pillar": "G",
+  "description": "Number of confirmed incidents of corruption or bribery",
+  "synonyms": [
+   "corruption cases",
+   "bribery cases",
+   "incidents of corruption",
+   "confirmed corruption incidents",
+   "corruption incidents"
+  ],
+  "aggregate": "sum"
+ }
+}

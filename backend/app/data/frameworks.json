@@ -1,0 +1,320 @@
+{
+ "BRSR": {
+  "name": "BRSR (SEBI Business Responsibility & Sustainability Report) - indicative mapping",
+  "requirements": [
+   {
+    "id": "BRSR-P6-ENERGY",
+    "title": "Principle 6: Total electricity and fuel consumption",
+    "metrics": [
+     "electricity_consumption",
+     "diesel_consumption"
+    ],
+    "topic": "energy",
+    "rules": [],
+    "applicability": {
+     "listed": true
+    }
+   },
+   {
+    "id": "BRSR-P6-WATER",
+    "title": "Principle 6: Water withdrawal",
+    "metrics": [
+     "water_withdrawal"
+    ],
+    "topic": "water",
+    "rules": [],
+    "applicability": {
+     "listed": true
+    }
+   },
+   {
+    "id": "BRSR-P6-GHG",
+    "title": "Principle 6: Scope 1 and Scope 2 emissions and intensity",
+    "metrics": [
+     "scope1_calc",
+     "scope2_location_calc"
+    ],
+    "topic": "emissions",
+    "rules": [],
+    "applicability": {
+     "listed": true
+    }
+   },
+   {
+    "id": "BRSR-P6-WASTE",
+    "title": "Principle 6: Waste generated",
+    "metrics": [
+     "waste_generated"
+    ],
+    "topic": "waste",
+    "rules": [],
+    "applicability": {
+     "listed": true
+    }
+   },
+   {
+    "id": "BRSR-P3-SAFETY",
+    "title": "Principle 3: Safety incidents and fatalities",
+    "metrics": [
+     "lost_time_injuries",
+     "fatalities"
+    ],
+    "topic": "safety",
+    "rules": [],
+    "applicability": {
+     "listed": true
+    }
+   },
+   {
+    "id": "BRSR-P5-WORKFORCE",
+    "title": "Principle 5/3: Workforce and gender diversity",
+    "metrics": [
+     "employees_total",
+     "female_employees"
+    ],
+    "topic": "diversity",
+    "rules": [],
+    "applicability": {
+     "listed": true
+    }
+   },
+   {
+    "id": "BRSR-P1-BOARD",
+    "title": "Board composition with women director",
+    "metrics": [
+     "board_members_total",
+     "women_on_board"
+    ],
+    "topic": "governance",
+    "rules": [
+     {
+      "type": "min",
+      "metric": "women_on_board",
+      "value": 1,
+      "ref": "Companies Act 2013 s.149(1) / SEBI LODR (listed companies) - confirm applicability",
+      "message": "Listed company has no woman director"
+     }
+    ],
+    "applicability": {
+     "listed": true
+    }
+   },
+   {
+    "id": "BRSR-P1-CORRUPTION",
+    "title": "Principle 1: Corruption and bribery incidents",
+    "metrics": [
+     "corruption_cases"
+    ],
+    "topic": "governance",
+    "rules": [],
+    "applicability": {
+     "listed": true
+    }
+   }
+  ]
+ },
+ "GRI": {
+  "name": "GRI Standards - indicative mapping",
+  "requirements": [
+   {
+    "id": "GRI-302-1",
+    "title": "Energy consumption within the organization",
+    "metrics": [
+     "electricity_consumption",
+     "diesel_consumption",
+     "natural_gas_consumption"
+    ],
+    "topic": "energy",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "GRI-303-3",
+    "title": "Water withdrawal",
+    "metrics": [
+     "water_withdrawal"
+    ],
+    "topic": "water",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "GRI-305-1",
+    "title": "Direct (Scope 1) GHG emissions",
+    "metrics": [
+     "scope1_calc"
+    ],
+    "topic": "emissions",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "GRI-305-2",
+    "title": "Energy indirect (Scope 2) GHG emissions",
+    "metrics": [
+     "scope2_location_calc"
+    ],
+    "topic": "emissions",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "GRI-306-3",
+    "title": "Waste generated",
+    "metrics": [
+     "waste_generated"
+    ],
+    "topic": "waste",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "GRI-403-9",
+    "title": "Work-related injuries",
+    "metrics": [
+     "lost_time_injuries",
+     "fatalities"
+    ],
+    "topic": "safety",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "GRI-405-1",
+    "title": "Diversity of governance bodies and employees",
+    "metrics": [
+     "female_employees",
+     "women_on_board",
+     "board_members_total"
+    ],
+    "topic": "diversity",
+    "rules": [],
+    "applicability": {}
+   }
+  ]
+ },
+ "IFRS_S1": {
+  "name": "IFRS S1 General Requirements - indicative coverage; narrative review required",
+  "requirements": [
+   {"id": "IFRS-S1-GOVERNANCE", "title": "Governance of sustainability-related risks and opportunities", "metrics": [], "topic": "governance", "rules": [], "applicability": {}, "manual_review": true, "review_detail": "Governance narrative and oversight evidence are not structurally modeled; reviewer assessment is required."},
+   {"id": "IFRS-S1-STRATEGY", "title": "Strategy and resilience for sustainability-related risks and opportunities", "metrics": [], "topic": "strategy", "rules": [], "applicability": {}, "manual_review": true, "review_detail": "Strategy, scenario analysis, and resilience evidence are not structurally modeled; reviewer assessment is required."},
+   {"id": "IFRS-S1-RISK-MANAGEMENT", "title": "Processes for identifying, assessing, prioritizing, and monitoring sustainability-related risks", "metrics": [], "topic": "risk_management", "rules": [], "applicability": {}, "manual_review": true, "review_detail": "Risk-management narrative and process evidence are not structurally modeled; reviewer assessment is required."},
+   {"id": "IFRS-S1-METRICS-TARGETS", "title": "Metrics and targets for material sustainability-related risks and opportunities", "metrics": [], "topic": "metrics_targets", "rules": [], "applicability": {}, "manual_review": true, "review_detail": "Materiality-specific metrics, targets, and progress are not fully modeled; reviewer assessment is required."}
+  ]
+ },
+ "IFRS_S2": {
+  "name": "IFRS S2 Climate-related Disclosures - indicative mapping",
+  "requirements": [
+   {
+    "id": "IFRS-S2-29a-i",
+    "title": "Absolute gross Scope 1 GHG emissions",
+    "metrics": [
+     "scope1_calc"
+    ],
+    "topic": "emissions",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "IFRS-S2-29a-ii",
+    "title": "Absolute gross Scope 2 GHG emissions (location-based)",
+    "metrics": [
+     "scope2_location_calc"
+    ],
+    "topic": "emissions",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "IFRS-S2-29a-iii",
+    "title": "Scope 3 GHG emissions (categories applicable)",
+    "metrics": [
+     "scope3_calc"
+    ],
+    "topic": "emissions",
+    "rules": [],
+    "applicability": {
+     "scope3_material": true
+    }
+   }
+  ]
+ },
+ "GHG_PROTOCOL": {
+  "name": "GHG Protocol calculation alignment - not a compliance determination",
+  "requirements": [
+   {"id": "GHG-PROTOCOL-SCOPE-1", "title": "Scope 1 direct emissions calculation", "metrics": ["scope1_calc"], "topic": "emissions", "rules": [], "applicability": {}},
+   {"id": "GHG-PROTOCOL-SCOPE-2-LOCATION", "title": "Scope 2 location-based calculation", "metrics": ["scope2_location_calc"], "topic": "emissions", "rules": [], "applicability": {}},
+   {"id": "GHG-PROTOCOL-SCOPE-2-MARKET", "title": "Scope 2 market-based calculation and contractual instruments", "metrics": ["scope2_market_calc"], "topic": "emissions", "rules": [], "applicability": {}, "manual_review": true, "review_detail": "Supplier-specific factors, contractual instruments, and residual-mix eligibility require reviewer validation."},
+   {"id": "GHG-PROTOCOL-SCOPE-3", "title": "Scope 3 value-chain categories and boundary completeness", "metrics": ["scope3_calc"], "topic": "emissions", "rules": [], "applicability": {}, "manual_review": true, "review_detail": "Only supported activity categories are calculated; category screening and boundary completeness require reviewer validation."}
+  ]
+ },
+ "ESRS": {
+  "name": "ESRS - indicative mapping",
+  "requirements": [
+   {
+    "id": "ESRS-E1-5",
+    "title": "Energy consumption and mix",
+    "metrics": [
+     "electricity_consumption",
+     "renewable_electricity"
+    ],
+    "topic": "energy",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "ESRS-E1-6",
+    "title": "Gross Scope 1, 2 emissions",
+    "metrics": [
+     "scope1_calc",
+     "scope2_location_calc"
+    ],
+    "topic": "emissions",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "ESRS-E3-4",
+    "title": "Water consumption",
+    "metrics": [
+     "water_withdrawal"
+    ],
+    "topic": "water",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "ESRS-E5-5",
+    "title": "Resource outflows: waste",
+    "metrics": [
+     "waste_generated"
+    ],
+    "topic": "waste",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "ESRS-S1-6",
+    "title": "Characteristics of the undertaking's employees",
+    "metrics": [
+     "employees_total",
+     "female_employees"
+    ],
+    "topic": "diversity",
+    "rules": [],
+    "applicability": {}
+   },
+   {
+    "id": "ESRS-S1-14",
+    "title": "Health and safety metrics",
+    "metrics": [
+     "lost_time_injuries",
+     "fatalities"
+    ],
+    "topic": "safety",
+    "rules": [],
+    "applicability": {}
+   }
+  ]
+ }
+}
